@@ -60,3 +60,55 @@ footer {
     background-color: #142d4e;
     color: white;
 }
+
+.internship-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px 8%;
+}
+
+.internship-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.internship-card h2 {
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+.internship-card p {
+    margin-bottom: 12px;
+}
+
+.internship-card button {
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .internship-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+.about-section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.about-section h1,
+.about-section h2 {
+    color: #142d4e;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
