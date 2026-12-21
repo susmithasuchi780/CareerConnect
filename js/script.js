@@ -1,4 +1,3 @@
-
 console.log("Welcome to CareerConnect!");
 
 function welcomeMessage() {
