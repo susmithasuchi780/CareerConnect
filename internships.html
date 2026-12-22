@@ -12,7 +12,6 @@
     <header>
         <nav class="navbar">
             <h2>CareerConnect</h2>
-
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -24,34 +23,53 @@
     <main>
         <section class="hero">
             <h1>Explore Internship Opportunities</h1>
+
+            <div class="search-container">
+                <input type="text" id="searchInput"
+                    placeholder="Search internships...">
+            </div>
+
+            <div class="filter-container">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="web">Web Development</option>
+                    <option value="python">Python</option>
+                    <option value="design">UI/UX Design</option>
+                </select>
+            </div>
+
             <p>Discover opportunities and start building your career.</p>
         </section>
 
-        <section class="internship-list">
-            <div class="internship-card">
-                <h2>Web Development Intern</h2>
-                <p>Company: Tech Solutions</p>
-                <p>Duration: 2 Months</p>
-                <p>Mode: Remote</p>
-                <button class="btn">Apply Now</button>
-            </div>
+        
+<section class="internship-list" id="internshipList">
+</section>
 
-            <div class="internship-card">
-                <h2>Python Developer Intern</h2>
-                <p>Company: Code Academy</p>
-                <p>Duration: 3 Months</p>
-                <p>Mode: Hybrid</p>
-                <button class="btn">Apply Now</button>
-            </div>
+        <p id="applyMessage"></p>
 
-            <div class="internship-card">
-                <h2>UI/UX Design Intern</h2>
-                <p>Company: Creative Studio</p>
-                <p>Duration: 2 Months</p>
-                <p>Mode: Remote</p>
-                <button class="btn">Apply Now</button>
-            </div>
-        </section>
+<section class="application-section">
+    <h2>Apply for an Internship</h2>
+    <form id="applicationForm">
+
+        <input type="text" id="studentName"
+            placeholder="Enter your name">
+
+        <input type="email" id="studentEmail"
+            placeholder="Enter your email">
+
+        <select id="selectedRole" disabled>
+            <option value="">Select Internship</option>
+            <option value="Web Development Intern">Web Development Intern</option>
+            <option value="Python Developer Intern">Python Developer Intern</option>
+            <option value="UI/UX Design Intern">UI/UX Design Intern</option>
+        </select>
+
+        <button type="submit" class="btn">Submit Application</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
     </main>
 
     <footer>
