@@ -286,3 +286,101 @@ footer {
     margin-top: 15px;
     font-weight: bold;
 }
+
+/* Mobile Navigation */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 10px;
+    }
+}
+
+/* Button Improvements */
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #142d4e;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.internship-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Layout Improvements */
+
+.internship-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+.internship-card {
+    min-width: 0;
+    padding: 25px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+    .internship-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .internship-list {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .internship-card {
+        width: 100%;
+    }
+
+    .application-section {
+        width: calc(100% - 30px);
+        box-sizing: border-box;
+    }
+}
